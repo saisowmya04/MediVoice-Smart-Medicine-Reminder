@@ -1,0 +1,123 @@
+{
+  "users": [
+    {
+      "name": "Ramarao",
+      "email": "ramarao@gmail.com",
+      "password": "ram12345",
+      "id": "1Jc-pqSNh-s"
+    },
+    {
+      "name": "Sai",
+      "email": "sai@gmail.com",
+      "password": "sai@12345",
+      "id": "F5dIf5fE9Mk"
+    },
+    {
+      "name": "Ram",
+      "email": "ram123@gmail.com",
+      "password": "Ram123@45",
+      "id": "Eeq0vE6otHA"
+    },
+    {
+      "name": "sita",
+      "email": "sita@gmail.com",
+      "password": "sita@12345",
+      "id": "RRzOCK10WaA"
+    },
+    {
+      "name": "Ravi Teja",
+      "email": "ravi12@gmail.com",
+      "password": "raviteja@12",
+      "id": "6HSXOhy26Ik"
+    }
+  ],
+  "medicines": [
+    {
+      "name": "paracetmol",
+      "dosage": "500mg",
+      "time": "12:17",
+      "frequency": "Daily",
+      "instructions": "After Lunch",
+      "active": true,
+      "userId": "1Jc-pqSNh-s",
+      "id": "TQ8QSBoE9HQ"
+    },
+    {
+      "name": "Vitamin B",
+      "dosage": "500mg",
+      "time": "13:47",
+      "frequency": "Daily",
+      "instructions": "After Lunch",
+      "active": false,
+      "userId": "F5dIf5fE9Mk",
+      "id": "TCbBd8AOWcI"
+    },
+    {
+      "name": "paracetmol",
+      "dosage": "500mg",
+      "time": "16:52",
+      "frequency": "Daily",
+      "instructions": "After lunch",
+      "active": true,
+      "userId": "Eeq0vE6otHA",
+      "id": "AB6_T49hDII"
+    },
+    {
+      "name": "Neurobeon",
+      "dosage": "200mg",
+      "time": "11:28",
+      "frequency": "Daily",
+      "instructions": "After Breakfast",
+      "active": true,
+      "userId": "6HSXOhy26Ik",
+      "id": "YfADQ5rez2w"
+    }
+  ],
+  "history": [
+    {
+      "userId": "1Jc-pqSNh-s",
+      "medicineId": "TQ8QSBoE9HQ",
+      "medicineName": "paracetmol",
+      "dosage": "500mg",
+      "scheduledTime": "12:17",
+      "date": "2026-11-25",
+      "status": "Taken",
+      "createdAt": "2026-11-25T06:47:00.132Z",
+      "id": "tK2nuvzPqBo"
+    },
+    {
+      "userId": "F5dIf5fE9Mk",
+      "medicineId": "TCbBd8AOWcI",
+      "medicineName": "Vitamin B",
+      "dosage": "500mg",
+      "scheduledTime": "13:47",
+      "date": "2026-11-25",
+      "status": "Missed",
+      "createdAt": "2026-11-25T08:17:00.828Z",
+      "id": "6xcAqsCjiDI"
+    },
+    {
+      "userId": "Eeq0vE6otHA",
+      "medicineId": "AB6_T49hDII",
+      "medicineName": "paracetmol",
+      "dosage": "500mg",
+      "scheduledTime": "16:52",
+      "date": "2026-12-15",
+      "status": "Taken",
+      "createdAt": "2026-12-15T11:22:00.403Z",
+      "id": "R0s0EGA-msM"
+    },
+    {
+      "userId": "6HSXOhy26Ik",
+      "medicineId": "YfADQ5rez2w",
+      "medicineName": "Neurobeon",
+      "dosage": "200mg",
+      "scheduledTime": "11:28",
+      "date": "2026-12-22",
+      "status": "Taken",
+      "createdAt": "2026-12-22T05:58:00.815Z",
+      "id": "MUyQQbDGDgA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

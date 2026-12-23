@@ -1,0 +1,675 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f2fa;
+    color: #292744;
+}
+
+button,
+input,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+}
+
+.app-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* NAVBAR */
+
+.navbar {
+    width: 250px;
+    background: #302b63;
+    color: white;
+    padding: 25px 15px;
+    min-height: 100vh;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    margin-bottom: 35px;
+    color: #d9d4ff;
+}
+
+.logo h2 {
+    font-size: 24px;
+}
+
+.nav-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    color: white;
+    background: transparent;
+    text-align: left;
+    border-radius: 8px;
+    width: 100%;
+}
+
+.nav-item:hover,
+.nav-item.active {
+    background: #514b9b;
+}
+
+.logout-btn {
+    margin-top: 25px;
+    color: #ffcaca;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 8px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #625d91;
+}
+
+.user-avatar {
+    width: 38px;
+    height: 38px;
+    background: #8b83d8;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.user-profile strong,
+.user-profile small {
+    display: block;
+}
+
+.user-profile small {
+    color: #d2ceec;
+    margin-top: 4px;
+    font-size: 11px;
+    overflow-wrap: anywhere;
+}
+
+/* MAIN CONTENT */
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.topbar {
+    background: white;
+    padding: 20px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 8px #0000000d;
+}
+
+.page {
+    padding: 30px;
+}
+
+.page h1 {
+    margin-bottom: 12px;
+}
+
+.page > p {
+    color: #77758f;
+    margin-bottom: 25px;
+}
+
+/* AUTHENTICATION */
+
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background: linear-gradient(135deg, #eeecff, #e1efff);
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 430px;
+    background: white;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px #302b6318;
+}
+
+.auth-icon {
+    width: 65px;
+    height: 65px;
+    background: #eeecff;
+    color: #514b9b;
+    border-radius: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 18px;
+}
+
+.auth-card h1 {
+    text-align: center;
+    color: #302b63;
+    margin-bottom: 10px;
+}
+
+.auth-description {
+    text-align: center;
+    color: #85839a;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+.auth-card label {
+    display: block;
+    margin: 15px 0 8px;
+    color: #383557;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.auth-input {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 12px;
+    border: 1px solid #dcd9ed;
+    border-radius: 8px;
+    color: #716bb2;
+}
+
+.auth-input:focus-within {
+    border-color: #7164c5;
+}
+
+.auth-input input {
+    width: 100%;
+    padding: 13px 0;
+    border: none;
+    outline: none;
+    background: transparent;
+}
+
+.auth-submit {
+    width: 100%;
+    padding: 14px;
+    margin-top: 22px;
+    background: #514b9b;
+    color: white;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.auth-submit:hover {
+    background: #393475;
+}
+
+.auth-submit:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.auth-footer {
+    text-align: center;
+    margin-top: 22px;
+    color: #77758f;
+    font-size: 14px;
+}
+
+.auth-footer button {
+    color: #514b9b;
+    background: transparent;
+    font-weight: bold;
+    margin-left: 5px;
+}
+
+.error-message {
+    color: #d33b55;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+/* WELCOME */
+
+.welcome {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.welcome p {
+    color: #77758f;
+    margin-top: 8px;
+}
+
+/* BUTTONS */
+
+.primary-btn {
+    background: #514b9b;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 7px;
+}
+
+.primary-btn:hover {
+    background: #393475;
+}
+
+.enabled-btn {
+    background: #d8f5e9;
+    color: #16805c;
+    padding: 12px 18px;
+    border-radius: 7px;
+}
+
+.secondary-btn {
+    background: #e9e7fb;
+    color: #514b9b;
+    padding: 9px 12px;
+    border-radius: 6px;
+}
+
+.delete-btn {
+    background: #ffe5e9;
+    color: #c03955;
+    padding: 9px 12px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.text-btn {
+    background: none;
+    color: #514b9b;
+    font-weight: bold;
+}
+
+/* DASHBOARD */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.stat-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #0000000a;
+    border-left: 4px solid #7164c5;
+}
+
+.stat-card svg {
+    color: #7164c5;
+}
+
+.stat-card h2 {
+    font-size: 30px;
+    margin: 15px 0 8px;
+}
+
+.stat-card p {
+    color: #77758f;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+/* MEDICINE CARDS */
+
+.medicine-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.medicine-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px #0000000a;
+}
+
+.medicine-icon {
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #7164c5;
+    background: #eeecff;
+}
+
+.medicine-info {
+    padding: 18px;
+}
+
+.medicine-card h3 {
+    margin-bottom: 12px;
+}
+
+.medicine-card p {
+    color: #77758f;
+    margin: 9px 0;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.status-active,
+.status-inactive {
+    display: inline-block;
+    margin: 10px 0;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.status-active {
+    color: #16805c;
+    background: #d8f5e9;
+}
+
+.status-inactive {
+    color: #c03955;
+    background: #ffe5e9;
+}
+
+.card-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+/* ADD MEDICINE */
+
+.medicine-form {
+    background: white;
+    max-width: 600px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #0000000a;
+}
+
+.medicine-form label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: bold;
+}
+
+.medicine-form input,
+.medicine-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dcd9ed;
+    border-radius: 6px;
+    outline: none;
+}
+
+.medicine-form input:focus,
+.medicine-form select:focus {
+    border-color: #7164c5;
+}
+
+.medicine-form button {
+    margin-top: 22px;
+    width: 100%;
+}
+
+.medicine-form button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* REMINDER */
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: #17153299;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 15px;
+}
+
+.reminder-modal {
+    position: relative;
+    width: 100%;
+    max-width: 460px;
+    background: white;
+    border-radius: 18px;
+    padding: 30px;
+    text-align: center;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.voice-icon {
+    color: #7164c5;
+    margin-bottom: 15px;
+}
+
+.reminder-modal h1 {
+    color: #514b9b;
+    margin-bottom: 12px;
+}
+
+.reminder-modal p {
+    color: #77758f;
+    margin: 12px 0;
+}
+
+.reminder-pill {
+    margin: 20px auto;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: #eeecff;
+    color: #7164c5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.close-btn {
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    background: transparent;
+}
+
+.reminder-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.taken-btn,
+.snooze-btn,
+.missed-btn {
+    padding: 12px;
+    border-radius: 7px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+.taken-btn {
+    background: #16805c;
+    color: white;
+    flex: 1;
+}
+
+.snooze-btn {
+    background: #e8e7fb;
+    color: #514b9b;
+    flex: 1;
+}
+
+.missed-btn {
+    background: #ffe5e9;
+    color: #c03955;
+    width: 100%;
+    margin-top: 12px;
+}
+
+/* HISTORY */
+
+.history-table {
+    overflow-x: auto;
+    background: white;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 17px;
+    text-align: left;
+    border-bottom: 1px solid #edf0f4;
+}
+
+th {
+    background: #eeecff;
+    color: #393475;
+}
+
+.history-taken,
+.history-missed,
+.history-pending {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.history-taken {
+    color: #16805c;
+}
+
+.history-missed {
+    color: #c03955;
+}
+
+.history-pending {
+    color: #a8791c;
+}
+
+.empty-state {
+    background: white;
+    padding: 40px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.loading {
+    padding: 100px;
+    text-align: center;
+    font-size: 22px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .medicine-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 700px) {
+    .app-container {
+        flex-direction: column;
+    }
+
+    .navbar {
+        width: 100%;
+        min-height: auto;
+        padding: 12px;
+    }
+
+    .logo {
+        margin-bottom: 10px;
+    }
+
+    .nav-links {
+        flex-direction: row;
+        overflow-x: auto;
+    }
+
+    .nav-item {
+        white-space: nowrap;
+        font-size: 13px;
+    }
+
+    .user-profile {
+        margin-bottom: 10px;
+    }
+
+    .topbar {
+        padding: 15px;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .page {
+        padding: 18px;
+    }
+
+    .stats-grid,
+    .medicine-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .auth-card {
+        padding: 25px 20px;
+    }
+}
