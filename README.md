@@ -287,3 +287,9 @@ Through this project, I gained practical experience in:
 
 **Primary Technologies:** React.js, JavaScript, CSS, Axios, JSON Server.
 
+
+## 👩‍💻 Author
+
+**Mangamuri Sai Sowmya**
+
+
